@@ -17,9 +17,9 @@
 
 ### 🔭 Right now
 
-- Building **Classfork** — teacher forks one live Linux machine to every student in the browser (Go backend)
-- Building **EnviLabs Authenticator**
-- Maintaining **[Kord-Ai](https://github.com/M3264/Kord-Ai)** — multi-functional WhatsApp bot, my most-starred project
+- Co-building **[Classfork](https://github.com/shellhaki/classfork)**, teacher forks one live Linux machine to every student in the browser (Go backend)
+- Maintaining **[EnviLabs Authenticator](https://github.com/envilabs/envi-authenticator)**, free, open-source authenticator for your sign-in codes
+- Maintaining **[Kord-Ai](https://github.com/M3264/Kord-Ai)**, multi-functional WhatsApp bot, my most-starred project
 
 ### 🔥 Featured
 
