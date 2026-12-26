@@ -17,11 +17,9 @@
 
 ### 🔭 Right now
 
+- Building **Classfork** — teacher forks one live Linux machine to every student in the browser (Go backend)
+- Building **EnviLabs Authenticator**
 - Maintaining **[Kord-Ai](https://github.com/M3264/Kord-Ai)** — multi-functional WhatsApp bot, my most-starred project
-- Building **[9t](https://github.com/M3264/9t)** — self-hosted workspace for files, snippets & links (browser + Android)
-- Building **FilmBase** — movie discovery app (TypeScript)
-- Exploring **Base Sepolia** escrow with **[ProofPay](https://github.com/M3264/ProofPay)**
-- Learning: **Next.js, Go, TensorFlow, and as much as I can**
 
 ### 🔥 Featured
 
@@ -65,3 +63,4 @@ More: [all 37 public repos here](https://github.com/M3264?tab=repositories)
 ---
 
 <p align="center"><sub>Company: <a href="https://github.com/CodeTheEarth">@CodeTheEarth</a> · If it breaks in prod, it was a feature experiment.</sub></p>
+
